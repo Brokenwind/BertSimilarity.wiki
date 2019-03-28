@@ -36,6 +36,16 @@
   ```
   segment_ids: 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
   ```
+  * input_ids,input_mask,segment_ids都会最为Bert模型的输入
+  ```
+        model = modeling.BertModel(
+            config=bert_config,
+            is_training=is_training,
+            input_ids=input_ids,
+            input_mask=input_mask,
+            token_type_ids=segment_ids,
+            use_one_hot_embeddings=use_one_hot_embeddings)
+  ```
 ### 模型结构
   * 获取Encoder部分的最后输出
   * 对Encoder的输出进行0.1的drop
