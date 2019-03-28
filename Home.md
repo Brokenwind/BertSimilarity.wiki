@@ -1,5 +1,5 @@
-### 首先先梳理一下整个流程
-- 输入处理  
+
+### 输入处理  
   先要读入数据，并对原始数据进行处理  
   例如，当要处理的样本是：
   ```
@@ -36,7 +36,7 @@
   ```
   segment_ids: 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
   ```
-- 模型结构
+### 模型结构
   * 获取Encoder部分的最后输出
   * 对Encoder的输出进行0.1的drop
   * drop后的结果后边接一层全连接层
@@ -51,7 +51,7 @@
             # 因为是相似度问题是二分类问题，所以每个样本通过softmax后有两个结果，分别是相似的概率和不相似的概率，两者之和为1
             probabilities = tf.nn.softmax(logits, axis=-1)
   ```
-- Loss函数
+### Loss函数
 用softmax loss的方式计算损失值，二分类的softmax相当于交叉熵
 ```
             log_probs = tf.nn.log_softmax(logits, axis=-1)
@@ -59,7 +59,7 @@
             per_example_loss = -tf.reduce_sum(one_hot_labels * log_probs, axis=-1)
             loss = tf.reduce_mean(per_example_loss)
 ```
-- 优化方法
+### 优化方法
 优化算法用的速度较快的Adam算法
 ```
   optimizer = AdamWeightDecayOptimizer(
