@@ -1,2 +1,12 @@
 ### 首先先梳理一下整个流程
-![avatar](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=BERT#R3Vjfc5sgAP5reFxOQQ0%2BamO2h3XrXS9b90iVqqsGj5DG9K8fBIwxmrZb26RLHnLwAYLfD1ABuijrz5xU2SVLaAGgldQATQCEnu%2FLfwWsNeAgRwMpzxMN2S1wnT9SA1oGXeYJXXQ6CsYKkVddMGbzOY1FByOcs1W32x0rurNWJKU94DomRR%2F9mSci0yh2rRb%2FQvM0a2a2LdNSkqazARYZSdhqB0IRQBecMaFLZX1BC8Vdw4seNz3Qul0Yp3PxkgGz77ObOnq8RN8eq1n%2B496N724%2FGXUeSLE0N2wWK9YNAzSRhJgq4yJjKZuTImrRkLPlPKFqGkvW2j5fGaskaEvwNxVibdQlS8EklImyMK16TjXRwXsz0IIteUyfuKGx8QjhKRVP9MNbBaRzKSup4Gs5jtOCiPyhuw5iPJRu%2B7U0y4Jh%2Bi9YH%2FdZjzzguyC0VAFPQBCByAcBBNgBkQsCZ1MYA98C2APQK%2BS9hbdcllKxJXBHtK4kqywX9LoiG%2BZWMqdD9D9QLmj9tAB9wswANDYuNzFH2NRXbWjsJgnZTmA86504tu1zszZ%2BobVta1iq43gbD3s72hjYB9IXgTQ5BmEEfKS8jaW93QH%2FD5hcI4uKzPcxudQu%2FMHyAP2T5wGdWx6aR4TnAwFPGYhmmc8kwgMBBoGtEqGaPp6F7dNbGA4widVeEUzU4RiGACM1hSQzdBWHqnWqNhYFYrW9YL3nTAHu2%2F%2FUDJ%2Be4LN7HISvPQvN0CuWy6lb5bA7sr32N3Y6QmJnTyG9RZmL7Im0XdW%2F6waHtpiNy9XJ6qp4%2BJbdk3IhOLvfvtbArgjydaVS%2Fco6VS92o7uCreKMcDFKWLwspRLwQEgWWldrBN23yQl03W5O7IGgWMcMCvwYD5eSP76%2B2XDtyo3NAL92Wye1ubyurXdrV5Tnkg%2FKDfiWuXvtkXsgd%2F5zues2HzeFQ8fTfgr7PvlfUuigvdPqHVMoq%2B2HEa1P%2B3UJRX8A)
+- 输入处理
+```
+INFO:tensorflow:tokens: [CLS] 如 何 得 知 关 闭 借 呗 [SEP] 想 永 久 关 闭 借 呗 [SEP]
+INFO:tensorflow:input_ids: 101 1963 862 2533 4761 1068 7308 955 1446 102 2682 3719 719 1068 7308 955 1446 102 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+INFO:tensorflow:input_mask: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+INFO:tensorflow:segment_ids: 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+INFO:tensorflow:label: 0 (id = 0)
+```
+- 模型结构
+- Loss函数
+- 优化方法
